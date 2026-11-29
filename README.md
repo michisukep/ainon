@@ -25,3 +25,5 @@
   - [第 6 回　「忘れない」「忘れていない」を英語にする](oboeru-6.md)：I'll never forget、Don't forget / Remember、before I forget、can't forget と unforgettable、I haven't forgotten
   - [第 7 回　remember to と remember -ing、forget to と forget -ing](oboeru-7.md)：「〜るのを」＝ to、「〜たのを」＝ -ing、「覚えている」が前向きの形を持たない非対称
   - [第 8 回　総括：なぜ「覚える・忘れる」と remember / forget は対応しないのか](oboeru-8.md)：多対多の対応表、五つの理由、日英双方向の誤用一覧、記憶の比喩への接続、「来る」との対比
+- 「思う」を極める
+  - [第 0 回　「思う」と think は何が違うか](omou-0.md)：「思う」の守備範囲、思う／考える、「と思います」と I think、シリーズの構成
