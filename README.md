@@ -6,7 +6,6 @@
 - [could は「成功した事実」を言わない](could.md)：現在形の can、過去形の could、so (that) との相性
 - [that's why と so の違い](thats-why.md)
 - [I'm sure の使い方](im-sure.md)：think との違い、皮肉、that 節が来る仕組み、that 節を取れる形容詞
-- [kinda は「ちょっと」だけではない](kinda.md)：一番一般的な使い方、品詞、kind of との違い（第0章）
 - [日本語の「た」を理解する](ta.md)：「た」は完了形、過去形と現在完了の選び方、仮定法との関係
 - 「来る」を極める
   - [第 1 回　「来る」という表現を英語にする](come-1.md)：will come / is coming / comes の使い分け
@@ -37,3 +36,4 @@
   - [第 7 回　「〜ではないか」「残念ながら」と I'm afraid](omou-7.md)：suspect / I have a feeling / might、I'm afraid は think の否定的な版
   - [第 8 回　感情・慕う・願望の「思う」](omou-8.md)：be ＋ 形容詞、miss / think of / care、want / would like、「思う」が消える
   - [第 9 回　総括：日本語は「思う」＋文末、英語は動詞を分ける](omou-9.md)：「思う」の地図、五つの理由、双方向の誤用、「来る」「覚える」との対比
+- [kinda は「ちょっと」だけではない](kinda.md)：一番一般的な使い方、品詞、kind of との違い（第0章）
