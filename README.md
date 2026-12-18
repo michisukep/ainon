@@ -27,3 +27,12 @@
   - [第 8 回　総括：なぜ「覚える・忘れる」と remember / forget は対応しないのか](oboeru-8.md)：多対多の対応表、五つの理由、日英双方向の誤用一覧、記憶の比喩への接続、「来る」との対比
 - 「思う」を極める
   - [第 0 回　「思う」と think は何が違うか](omou-0.md)：「思う」の守備範囲、思う／考える、「と思います」と I think、シリーズの構成
+  - [第 1 回　「〜と思う」を英語にする](omou-1.md)：確信度は動詞で、否定は I don't think、丁寧の「思います」は訳さない
+  - [第 2 回　「思う」と「考える」](omou-2.md)：think that と think about、consider / figure out / come up with、I'm thinking と I think
+  - [第 3 回　「思っている」「思った」を英語にする](omou-3.md)：I think と I'm thinking of、I thought の「違った」、「思っていた」に過去完了は不要
+  - [第 4 回　「〜ようと思う」を英語にする](omou-4.md)：I think I'll、thinking of / planning to / going to、was going to、意志の階段
+  - [第 5 回　「〜かな」「〜だろうか」と wonder](omou-5.md)：I wonder if / wh-、「かな」の派生、I wonder. と No wonder.
+  - [第 6 回　I was wondering if の依頼](omou-6.md)：疑問の報告に変える、過去形・進行形・could で距離を置く、「〜と思いまして」との対応
+  - [第 7 回　「〜ではないか」「残念ながら」と I'm afraid](omou-7.md)：suspect / I have a feeling / might、I'm afraid は think の否定的な版
+  - [第 8 回　感情・慕う・願望の「思う」](omou-8.md)：be ＋ 形容詞、miss / think of / care、want / would like、「思う」が消える
+  - [第 9 回　総括：日本語は「思う」＋文末、英語は動詞を分ける](omou-9.md)：「思う」の地図、五つの理由、双方向の誤用、「来る」「覚える」との対比
