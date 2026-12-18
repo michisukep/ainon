@@ -6,6 +6,7 @@
 - [could は「成功した事実」を言わない](could.md)：現在形の can、過去形の could、so (that) との相性
 - [that's why と so の違い](thats-why.md)
 - [I'm sure の使い方](im-sure.md)：think との違い、皮肉、that 節が来る仕組み、that 節を取れる形容詞
+- [kinda は「ちょっと」だけではない](kinda.md)：一番一般的な使い方、品詞、kind of との違い（第0章）
 - [日本語の「た」を理解する](ta.md)：「た」は完了形、過去形と現在完了の選び方、仮定法との関係
 - 「来る」を極める
   - [第 1 回　「来る」という表現を英語にする](come-1.md)：will come / is coming / comes の使い分け
